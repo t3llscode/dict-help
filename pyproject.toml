@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dict-help"
+version = "1.0.0"
+description = "A utility module for converting between flat and nested dictionaries"
+readme = "README.md"
+authors = [
+    {name = "Tell Hensel", email = "git@t3l.ls"}
+]
+license = {file = "LICENSE.txt"}
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers", 
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8", 
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+keywords = ["dictionary", "nested", "flatten", "utility", "data-structure"]
+requires-python = ">=3.7"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/t3llscode/dict-help"
+"Bug Reports" = "https://github.com/t3llscode/dict-help/issues"
+"Source" = "https://github.com/t3llscode/dict-help"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dicthelp*"]

@@ -8,6 +8,10 @@ If you have an API Endpoint which expects a nested dictionary, you can use this 
 
 You can also use the `nest_integrate` function to integrate a flat dictionary into an existing nested dictionary, which is useful for merging data from different sources, for example if one part of the config is created in the backend and supplemented by user input.
 
+## Installation
+
+Check the [INSTALLATION.md](docs/INSTALLATION.md) file for detailed installation instructions.
+
 ## Functions
 
 ### nest(flat_dict, separator)
@@ -116,3 +120,13 @@ print(flat_dict)
 #     "exterior>>size>>x": 10,
 #     "exterior>>size>>y": 20
 # }
+
+```
+
+## Running Tests
+
+To run the test suite:
+
+```bash
+python -m tests.test_dicthelp
+```

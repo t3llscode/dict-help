@@ -1,0 +1,10 @@
+# Development dependencies
+# (No runtime dependencies for this package)
+
+# For building and packaging
+build>=0.7.0
+twine>=4.0.0
+
+# For testing (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
