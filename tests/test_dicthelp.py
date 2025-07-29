@@ -7,10 +7,10 @@ import os
 
 # Try to import installed package first, fallback to local if running from source
 try:
-    import dicthelp
+    import dict_help
 except ImportError:
-    sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
-    import dicthelp
+    sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'src')))
+    import dict_help
 
 
 def test_nest():
@@ -41,7 +41,7 @@ def test_nest():
         }
     }
     
-    result = dicthelp.nest(flat_dict, ">>")
+    result = dict_help.nest(flat_dict, ">>")
     print("Input:", flat_dict)
     print("Output:", result)
     print("Expected:", expected)
@@ -85,7 +85,7 @@ def test_nest_integrate():
         }
     }
     
-    result = dicthelp.nest_integrate(original_dict, flat_dict, ">>", overwrite=True)
+    result = dict_help.nest_integrate(original_dict, flat_dict, ">>", overwrite=True)
     print("Original:", original_dict)
     print("Flat to integrate:", flat_dict)
     print("Output:", result)
@@ -122,7 +122,7 @@ def test_flatten():
         "exterior>>size>>y": 20
     }
     
-    result = dicthelp.flatten(nested_dict, ">>")
+    result = dict_help.flatten(nested_dict, ">>")
     print("Input:", nested_dict)
     print("Output:", result)
     print("Expected:", expected)
@@ -140,8 +140,8 @@ def test_roundtrip():
         "e>>f": "value3"
     }
     
-    nested = dicthelp.nest(original_flat, ">>")
-    flattened = dicthelp.flatten(nested, ">>")
+    nested = dict_help.nest(original_flat, ">>")
+    flattened = dict_help.flatten(nested, ">>")
     
     print("Original flat:", original_flat)
     print("Nested:", nested)

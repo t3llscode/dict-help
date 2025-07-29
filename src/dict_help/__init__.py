@@ -7,7 +7,7 @@ and vice versa, using a configurable separator to define the nesting structure.
 
 from .core import nest, nest_integrate, flatten
 
-__version__ = "0.0.1"
+__version__ = "0.1.0"
 __author__ = "Tell Hensel"
 __email__ = "git@t3l.ls"
 

@@ -1,6 +1,6 @@
 include README.md
 include LICENSE.txt
 include pyproject.toml
-recursive-include dicthelp *.py
+recursive-include src/dict_help *.py
 recursive-include docs *.md
 recursive-include tests *.py

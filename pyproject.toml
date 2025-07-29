@@ -3,8 +3,8 @@ requires = ["setuptools>=45", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dict-help"
-version = "1.0.0"
+name = "dict_help"
+version = "0.1.0"
 description = "A utility module for converting between flat and nested dictionaries"
 readme = "README.md"
 authors = [
@@ -35,5 +35,5 @@ Homepage = "https://github.com/t3llscode/dict-help"
 "Source" = "https://github.com/t3llscode/dict-help"
 
 [tool.setuptools.packages.find]
-where = ["."]
-include = ["dicthelp*"]
+where = ["src"]
+include = ["dict_help*"]
